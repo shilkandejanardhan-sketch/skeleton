@@ -55,5 +55,5 @@ const tarsals=[['Talus','Receives weight from tibia and forms ankle joint.'],['C
 group('tarsals','foot','Tarsal bones','घोटा व टाचेची हाडे','Short bones','Hindfoot and midfoot, seven per foot','Bear weight, stabilize ankle and support arches.','Includes talus, calcaneus, navicular, cuboid and three cuneiforms.',both(s=>tarsals.map(([n,d])=>['tarsal-'+s.toLowerCase()+'-'+n.toLowerCase().replaceAll(' ','-'),s+' '+n,d])));
 group('metatarsals','foot','Metatarsals','पायाच्या तळव्याची हाडे','Long bones','Forefoot, five per foot','Transfer load and aid forward propulsion.','Numbered I–V from great toe to little toe.',both(s=>range(5,n=>['metatarsal-'+s.toLowerCase()+'-'+n,s+' metatarsal '+n,'Connects a tarsal region to the corresponding toe.'])));
 phalanges('foot','foot-phalanges','Toe phalanges',['Great toe','Second toe','Third toe','Fourth toe','Little toe'],'Toes, 14 per foot','Aid balance and push-off during walking.');
-window.Jordan={groups,bones,sources,base};
+window.OSTEON={groups,bones,sources,base};
 })();
